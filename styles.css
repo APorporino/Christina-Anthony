@@ -1,0 +1,185 @@
+:root {
+  --bg: #f7f3ec;
+  --ink: #2c2a26;
+  --muted: #6b6458;
+  --line: #d9d0c1;
+  --accent: #6e4b3a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 6vw;
+  background: color-mix(in srgb, var(--bg) 88%, white);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+}
+
+.logo {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.35rem;
+  letter-spacing: 0.12em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.nav nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem 1.25rem;
+}
+
+.nav nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+}
+
+.nav nav a:hover {
+  color: var(--ink);
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 6vw 5rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 5.5rem 0 4.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 9vw, 5.4rem);
+  line-height: 1.05;
+  font-style: italic;
+}
+
+.date,
+.place {
+  margin: 0.4rem 0 0;
+}
+
+.date {
+  margin-top: 1.2rem;
+  font-size: 1.2rem;
+}
+
+.place {
+  color: var(--muted);
+}
+
+section {
+  padding: 3.4rem 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 4.25rem;
+}
+
+h2 {
+  margin: 0 0 1.6rem;
+  text-align: center;
+  font-size: 2.15rem;
+}
+
+h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.45rem;
+}
+
+p {
+  margin: 0 0 0.75rem;
+}
+
+.split {
+  display: grid;
+  gap: 2rem;
+  text-align: center;
+}
+
+.note,
+.lede {
+  text-align: center;
+  color: var(--muted);
+}
+
+.note + .note {
+  margin-top: 1.1rem;
+}
+
+.lede {
+  margin-bottom: 1.6rem;
+}
+
+.venue {
+  text-align: center;
+}
+
+h3 a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+
+h3 a:hover {
+  border-bottom-color: var(--accent);
+}
+
+footer {
+  padding: 2rem 6vw 3rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+footer p {
+  margin: 0;
+}
